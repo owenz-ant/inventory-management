@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -106,6 +107,8 @@ export default {
     title: '注文',
     description: '顧客注文の表示と管理',
     allOrders: 'すべての注文',
+    submittedOrders: '提出済み注文',
+    noSubmittedOrders: '提出済みの補充注文はありません',
     totalOrders: '総注文数',
     totalRevenue: '総収益',
     avgOrderValue: '平均注文額',
@@ -125,6 +128,8 @@ export default {
       totalValue: '合計金額',
       status: 'ステータス',
       expectedDelivery: '予定配達日',
+      leadTime: 'リードタイム',
+      leadTimeDays: '{days}日',
       actualDelivery: '実際の配達日'
     }
   },
@@ -188,6 +193,50 @@ export default {
     }
   },
 
+  // Restocking
+  restocking: {
+    title: '補充計画',
+    description: '需要予測に基づき予算内で補充注文を計画',
+    budgetLabel: '補充予算',
+    budgetHint: 'スライダーまたは金額を入力',
+    stats: {
+      budget: '予算',
+      plannedSpend: '計画支出',
+      remaining: '残額',
+      itemsCount: '発注品目数'
+    },
+    recommendationsTitle: '推奨発注',
+    skippedTitle: '対象外',
+    table: {
+      sku: 'SKU',
+      item: '品目',
+      trend: '傾向',
+      onHand: '在庫',
+      forecast: '予測',
+      shortage: '不足',
+      unitCost: '単価',
+      qtyToOrder: '発注数',
+      lineTotal: '小計',
+      coverage: '充足'
+    },
+    coverage: {
+      full: '完全',
+      partial: '一部'
+    },
+    skippedReasons: {
+      no_shortage: '不足なし',
+      missing_unit_cost: '単価未設定',
+      insufficient_budget: '予算不足'
+    },
+    noRecommendations: 'この予算内で発注できる品目はありません',
+    placeOrder: '発注する',
+    submitting: '送信中...',
+    orderSuccess: '注文 {orderNumber} を送信しました。納期は{days}日後です。',
+    viewOrders: '注文を表示',
+    errorLoad: '推奨の読み込みに失敗しました',
+    errorSubmit: '発注に失敗しました'
+  },
+
   // Filters
   filters: {
     timePeriod: '期間',
@@ -204,6 +253,7 @@ export default {
     shipped: '出荷済み',
     processing: '処理中',
     backordered: 'バックオーダー',
+    submitted: '提出済み',
     inStock: '在庫あり',
     lowStock: '在庫僅少',
     adequate: '適量'

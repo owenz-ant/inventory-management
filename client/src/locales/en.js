@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -106,6 +107,8 @@ export default {
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
+    submittedOrders: 'Submitted Orders',
+    noSubmittedOrders: 'No restocking orders submitted yet',
     totalOrders: 'Total Orders',
     totalRevenue: 'Total Revenue',
     avgOrderValue: 'Avg Order Value',
@@ -125,6 +128,8 @@ export default {
       totalValue: 'Total Value',
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
+      leadTime: 'Lead Time',
+      leadTimeDays: '{days} days',
       actualDelivery: 'Actual Delivery'
     }
   },
@@ -188,6 +193,50 @@ export default {
     }
   },
 
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan replenishment orders against a budget using demand forecasts',
+    budgetLabel: 'Restocking Budget',
+    budgetHint: 'Drag the slider or enter an amount',
+    stats: {
+      budget: 'Budget',
+      plannedSpend: 'Planned Spend',
+      remaining: 'Remaining',
+      itemsCount: 'Items to Order'
+    },
+    recommendationsTitle: 'Recommended Orders',
+    skippedTitle: 'Not Included',
+    table: {
+      sku: 'SKU',
+      item: 'Item',
+      trend: 'Trend',
+      onHand: 'On Hand',
+      forecast: 'Forecast',
+      shortage: 'Shortage',
+      unitCost: 'Unit Cost',
+      qtyToOrder: 'Qty to Order',
+      lineTotal: 'Line Total',
+      coverage: 'Coverage'
+    },
+    coverage: {
+      full: 'Full',
+      partial: 'Partial'
+    },
+    skippedReasons: {
+      no_shortage: 'No shortage',
+      missing_unit_cost: 'Missing unit cost',
+      insufficient_budget: 'Insufficient budget'
+    },
+    noRecommendations: 'No items fit within this budget',
+    placeOrder: 'Place Order',
+    submitting: 'Submitting...',
+    orderSuccess: 'Order {orderNumber} submitted. Expected delivery in {days} days.',
+    viewOrders: 'View in Orders',
+    errorLoad: 'Failed to load recommendations',
+    errorSubmit: 'Failed to place order'
+  },
+
   // Filters
   filters: {
     timePeriod: 'Time Period',
@@ -204,6 +253,7 @@ export default {
     shipped: 'Shipped',
     processing: 'Processing',
     backordered: 'Backordered',
+    submitted: 'Submitted',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
     adequate: 'Adequate'
